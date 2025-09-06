@@ -39,8 +39,6 @@ Ce wiki a pour but de vous guider à travers les fonctionnalités, l'architectur
 - [Installation et Lancement](./Installation)
 - [Fonctionnalités](./Fonctionnalites)
 - [Configuration et Paramètres](./Parametres)
-- [Packaging et Build](./Build)
-- [Développement et Architecture](./Developpement)
 - [FAQ et Dépannage](./FAQ)
 - [Roadmap et Contribuer](./Contribuer)
 
